@@ -299,7 +299,7 @@ const lsGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}}, lsSet
 /* ================= القاعدة المشتركة (Supabase) =================
    املأ القيمتين التاليتين من: Project Settings ← API
    إذا تُركتا فارغتين يعمل الملف محلياً على هذا المتصفح فقط. */
-const SUPABASE_URL="", SUPABASE_KEY="";
+const SUPABASE_URL="https://lpqrtxpkamtottnnfgio.supabase.co", SUPABASE_KEY="sb_publishable_gZwAzdeqS7sBNk-M1N3n2w_gbKn7n-8";
 const CLOUD=!!(SUPABASE_URL&&SUPABASE_KEY);
 let sb=null,cloudReady=!CLOUD,cloudFail='',base={},pend=0,resync=false,wq=Promise.resolve(),lastWrite={};
 if(CLOUD){if(window.supabase){sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY,{auth:{persistSession:false}})}else cloudFail='تعذر تحميل مكتبة Supabase (تحقق من الإنترنت)'}
